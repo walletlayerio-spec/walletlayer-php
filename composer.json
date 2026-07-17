@@ -18,8 +18,8 @@
     "webhooks"
   ],
   "support": {
-    "issues": "https://github.com/walletlayer/walletlayer-php/issues",
-    "source": "https://github.com/walletlayer/walletlayer-php"
+    "issues": "https://github.com/walletlayerio-spec/walletlayer-php/issues",
+    "source": "https://github.com/walletlayerio-spec/walletlayer-php"
   },
   "autoload": {
     "psr-4": {
