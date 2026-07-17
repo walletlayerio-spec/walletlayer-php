@@ -1,0 +1,35 @@
+{
+  "name": "walletlayer/php",
+  "description": "WalletLayer PHP SDK for server-side hosted checkout integrations.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://walletlayer.io",
+  "authors": [
+    {
+      "name": "WalletLayer",
+      "homepage": "https://walletlayer.io"
+    }
+  ],
+  "keywords": [
+    "walletlayer",
+    "crypto",
+    "checkout",
+    "payments",
+    "webhooks"
+  ],
+  "support": {
+    "issues": "https://github.com/walletlayer/walletlayer-php/issues",
+    "source": "https://github.com/walletlayer/walletlayer-php"
+  },
+  "autoload": {
+    "psr-4": {
+      "WalletLayer\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.0"
+  }
+}
